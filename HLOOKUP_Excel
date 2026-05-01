@@ -1,0 +1,32 @@
+📊 Penggunaan HLOOKUP pada Data Barang di Excel
+Deskripsi
+Proyek ini berfokus pada pengolahan data barang menggunakan Microsoft Excel dengan memanfaatkan fungsi HLOOKUP untuk mengambil data dari tabel bantu.
+
+Dataset
+Data terdiri dari:
+- Kode barang
+- Nama barang
+- Harga satuan
+- Satuan
+Serta tabel bantu sebagai referensi data.
+
+Tools & Fungsi yang Digunakan
+- Microsoft Excel
+- Fungsi HLOOKUP
+- Tabel referensi (lookup table)
+
+Hasil
+- Data barang berhasil diisi otomatis berdasarkan kode
+- Nama barang, harga, dan satuan ditampilkan secara akurat
+- Pengolahan data menjadi lebih cepat dan efisien
+
+Tujuan Proyek
+- Memahami penggunaan fungsi HLOOKUP
+- Melatih pengambilan data dari tabel referensi
+- Mengolah data barang secara terstruktur
+
+Insight
+Fungsi HLOOKUP membantu mengambil data secara otomatis dari tabel referensi sehingga mengurangi kesalahan input manual.
+
+Penutup
+Proyek ini merupakan latihan dasar dalam pengolahan data menggunakan fungsi lookup di Excel.
